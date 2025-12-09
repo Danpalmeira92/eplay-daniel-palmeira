@@ -3,6 +3,8 @@ import Hero from '../../components/Hero'
 import Section from '../../components/Section'
 import Gallery from '../../components/Gallery'
 
+import hogwarts from '../../assets/images/fundo_hogwarts.png'
+
 const Product = () => {
   const { id } = useParams()
 
@@ -33,7 +35,7 @@ const Product = () => {
           e legendas podem ser ajustadas nas configurações do jogo.
         </p>
       </Section>
-      <Gallery />
+      <Gallery name="jogo teste" defaultCover={hogwarts} />
     </>
   )
 }
