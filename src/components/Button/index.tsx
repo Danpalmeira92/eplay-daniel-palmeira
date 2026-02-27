@@ -2,6 +2,7 @@ import { ButtonContainer, ButtonLink } from './styles'
 
 export type Props = {
   type: 'button' | 'link'
+  htmlType?: 'button' | 'submit' | 'reset'
   title: string
   to?: string
   onClick?: () => void
@@ -11,6 +12,7 @@ export type Props = {
 
 const Button = ({
   type,
+  htmlType = 'button',
   title,
   to,
   onClick,
@@ -21,7 +23,7 @@ const Button = ({
     return (
       <ButtonContainer
         variant={variant}
-        type="button"
+        type={htmlType}
         title={title}
         onClick={onClick}
       >
