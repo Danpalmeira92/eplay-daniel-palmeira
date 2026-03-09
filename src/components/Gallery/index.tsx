@@ -1,29 +1,13 @@
 import { useState } from 'react'
-import { GalleryItem } from '../../pages/Home'
+
 import Section from '../Section'
+import { GalleryItem } from '../../pages/Home'
 
-import { Item, Items, Action, Modal, ModalContent } from './styles'
-
-import hogwarts from '../../assets/images/image-galeria.png'
-import hogwartsModal from '../../assets/images/hogwarts-modal.png'
 import play from '../../assets/images/play.png'
 import zoom from '../../assets/images/zoom.png'
 import fechar from '../../assets/images/close 1.png'
 
-const mock: GalleryItem[] = [
-  {
-    type: 'image',
-    url: hogwartsModal
-  },
-  {
-    type: 'image',
-    url: hogwarts
-  },
-  {
-    type: 'video',
-    url: 'https://www.youtube.com/embed/yF29baX-IsA?si=7Ffxhs2O7FZfG-TL'
-  }
-]
+import { Item, Items, Action, Modal, ModalContent } from './styles'
 
 type Props = {
   defaultCover: string
